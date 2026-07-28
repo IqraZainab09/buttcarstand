@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940556834848",
+    "project_id": "buttcarstand",
+    "storage_bucket": "buttcarstand.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940556834848:android:38a52118e08f2a45238445",
+        "android_client_info": {
+          "package_name": "com.example.buttcarstand"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6VNkERqZuwy7ZeNRKRaW6ecDzzF_7PKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
