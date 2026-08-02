@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'parking_screen.dart';
 import 'self_drive_rental_screen.dart';
-
+import 'rental_with_driver_screen.dart';
+import 'hill_station_tours_screen.dart';
+import 'wedding_event_car_screen.dart';
 
 const Color kPrimary = Color(0xFF1D4E5F);
 const Color kAccent = Color(0xFFC9963B);
@@ -544,25 +546,49 @@ class _HomeScreenState extends State<HomeScreen> {
 
                         return ServicePhotoCard(
                           service: service,
-                        onTap: () {
-  if (service.label == 'Car Parking') {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => const ParkingScreen(),
-      ),
-    );
-  } else if (service.label == 'Self-Drive Rental') {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => const SelfDriveRentalScreen(),
-      ),
-    );
+                          onTap: () {
+                            if (service.label == 'Car Parking') {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) => const ParkingScreen(),
+                                ),
+                              );
+                            } else if (service.label == 'Self-Drive Rental') {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) =>
+                                      const SelfDriveRentalScreen(),
+                                ),
+                              );
+                            } else if (service.label == 'Rental with Driver') {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) =>
+                                      const RentalWithDriverScreen(),
+                                ),
+                              );
+                            } else if (service.label == 'Hill Station Tours') {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) =>
+                                      const HillStationToursScreen(),
+                                ),
+                              );
+                            }  else if (service.label == 'Wedding / Event Car') {
+  Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (context) => const WeddingEventCarScreen(),
+    ),
+  );
   } else {
-    _showComingSoon(service.label);
-  }
-},
+                              _showComingSoon(service.label);
+                            }
+                          },
                         );
                       },
                     ),
